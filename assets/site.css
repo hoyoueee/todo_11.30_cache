@@ -1,0 +1,22 @@
+/* Navigation only; report figures and captions retain their source styling. */
+:root{--ink:#1d3533;--line:#d2dbde;--accent:#315e59;--header-height:112px}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(var(--header-height) + 20px)}
+.site-header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);font-family:"Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;color:var(--ink)}
+.header-inner{max-width:1400px;margin:0 auto;padding:20px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.site-heading h1{margin:0;font-size:23px;line-height:1.5;font-weight:700}
+.site-heading p{margin:4px 0 0;color:#62736f;font-size:13px;line-height:1.6}
+.framework-tabs{display:flex;gap:6px;padding:5px;background:#f0f4f3;border:1px solid #e0e7e5;border-radius:12px;flex-shrink:0}
+.framework-tabs button{min-height:44px;padding:10px 20px;border:1px solid transparent;border-radius:8px;background:transparent;color:#536762;font:600 16px/1.4 Arial,"Microsoft YaHei",sans-serif;cursor:pointer}
+.framework-tabs button span{margin-left:8px;font-size:12px;font-weight:400;white-space:nowrap}
+.framework-tabs button[aria-selected="true"]{background:var(--accent);color:white;border-color:var(--accent)}
+.framework-tabs button:hover{border-color:#819594}
+.framework-tabs button:focus-visible,.skip-link:focus-visible,[role="tabpanel"]:focus-visible{outline:3px solid #467cbb;outline-offset:3px}
+[hidden]{display:none!important}
+.skip-link{position:fixed;top:-100px;left:16px;z-index:20;padding:12px 18px;background:white;color:var(--ink);font-family:sans-serif}
+.skip-link:focus{top:8px}
+.no-script{padding:12px 28px;font-family:sans-serif}
+#reports{max-width:none;margin:0;padding:0}
+#reports>section{outline-offset:-3px}
+@media(max-width:700px){.header-inner{padding:12px 16px;flex-direction:column;align-items:flex-start;gap:10px}.site-heading h1{font-size:19px}.site-heading p{font-size:12px}.framework-tabs{width:100%}.framework-tabs button{flex:1;padding:8px 10px;font-size:15px}.framework-tabs button span{font-size:11px;margin-left:5px}}
+@media print{.site-header,.skip-link,.no-script{display:none!important}#reports{padding:0}}
